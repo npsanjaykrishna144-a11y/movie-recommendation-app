@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Recommendation App - v3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎬 Movie Recommendations</h1>
+            <p>Version 3 - With Filtering & Sorting</p>
+        </header>
+        
+        <main>
+            <section class="controls">
+                <div class="filters">
+                    <div class="filter-group">
+                        <label for="genre-filter">Filter by Genre:</label>
+                        <select id="genre-filter">
+                            <option value="all">All Genres</option>
+                            <option value="action">Action</option>
+                            <option value="sci-fi">Sci-Fi</option>
+                            <option value="thriller">Thriller</option>
+                            <option value="crime">Crime</option>
+                            <option value="drama">Drama</option>
+                            <option value="fantasy">Fantasy</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="rating-filter">Minimum Rating:</label>
+                        <select id="rating-filter">
+                            <option value="0">All Ratings</option>
+                            <option value="4">4.0 and above</option>
+                            <option value="4.5">4.5 and above</option>
+                            <option value="4.7">4.7 and above</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="sort-filter">Sort by:</label>
+                        <select id="sort-filter">
+                            <option value="title-asc">Title (A-Z)</option>
+                            <option value="title-desc">Title (Z-A)</option>
+                            <option value="rating-desc">Rating (High to Low)</option>
+                            <option value="rating-asc">Rating (Low to High)</option>
+                        </select>
+                    </div>
+                    
+                    <button id="reset-filters" class="reset-btn">Reset Filters</button>
+                </div>
+            </section>
+            
+            <div id="movie-count" class="movie-count"></div>
+            
+            <div id="movie-list" class="movie-grid">
+                <!-- Movies will be dynamically loaded here -->
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2024 Movie Recommendation App | Roll No: 23MIS0549</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

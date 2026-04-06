@@ -1,0 +1,10 @@
+FROM nginx:alpine
+
+# Copy the v1 application files
+COPY ../v1/ /usr/share/nginx/html/
+
+# Expose port 80
+EXPOSE 80
+
+# Start nginx
+CMD ["nginx", "-g", "daemon off;"]
